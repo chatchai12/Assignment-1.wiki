@@ -42,8 +42,8 @@
 >หากสำเร็จจะขึ้น succeed
 
 ![](https://github.com/chatchai12/Assignment-1/blob/main/image_jenkins/6.jpg)
->
+> คลิก pull 
 ![](https://github.com/chatchai12/Assignment-1/blob/main/image_jenkins/7.jpg)
->
+>หาก pull สำเร็จจะขึ้นสีฟ้า
 ![](https://github.com/chatchai12/Assignment-1/blob/main/image_jenkins/8.jpg)
->
+>ไฟล์ที่ถูก pull มาจาก git

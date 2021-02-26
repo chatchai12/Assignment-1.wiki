@@ -26,17 +26,17 @@
 
 
 
-<img src="image_jenkins/2.jpg" width = "600"/>
+![](https://github.com/chatchai12/Assignment-1/blob/main/image_jenkins/2.jpg)
 	>การ pull git
 
 
-<img src="image_jenkins/3.jpg" width = "600"/>
+![](https://github.com/chatchai12/Assignment-1/blob/main/image_jenkins/3.jpg)
 	>ตั้งค่าเวลาการ ดึง
 
 
-<img src="image_jenkins/4.jpg" width = "600"/>
+![](https://github.com/chatchai12/Assignment-1/blob/main/image_jenkins/4.jpg)
 	>ติดตั้ง Robot framework plugin
 
 
-<img src="image_jenkins/5.jpg" width = "600"/>
+![](https://github.com/chatchai12/Assignment-1/blob/main/image_jenkins/5.jpg)
 	>หากสำเร็จจะขึ้น succeed

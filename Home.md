@@ -21,7 +21,7 @@
 เมื่อทำการดาวน์โหลดเสร็จแล้วให้ทำการติดตั้ง 
 
 
-<img src="image_jenkins/1" width = "600"/>
+![](https://github.com/chatchai12/Assignment-1/blob/main/image_jenkins/1.jpg)
 
 
 

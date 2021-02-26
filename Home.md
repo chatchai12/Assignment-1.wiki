@@ -22,21 +22,21 @@
 
 
 ![](https://github.com/chatchai12/Assignment-1/blob/main/image_jenkins/1.jpg)
-
+>ดาวโหลดส่วนเกี่ยวข้อง
 
 
 
 ![](https://github.com/chatchai12/Assignment-1/blob/main/image_jenkins/2.jpg)
-	>การ pull git
+>การ pull git
 
 
 ![](https://github.com/chatchai12/Assignment-1/blob/main/image_jenkins/3.jpg)
-	>ตั้งค่าเวลาการ ดึง
+>ตั้งค่าเวลาการ ดึง
 
 
 ![](https://github.com/chatchai12/Assignment-1/blob/main/image_jenkins/4.jpg)
-	>ติดตั้ง Robot framework plugin
+>ติดตั้ง Robot framework plugin
 
 
 ![](https://github.com/chatchai12/Assignment-1/blob/main/image_jenkins/5.jpg)
-	>หากสำเร็จจะขึ้น succeed
+>หากสำเร็จจะขึ้น succeed

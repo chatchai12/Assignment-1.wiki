@@ -40,3 +40,10 @@
 
 ![](https://github.com/chatchai12/Assignment-1/blob/main/image_jenkins/5.jpg)
 >หากสำเร็จจะขึ้น succeed
+
+![](https://github.com/chatchai12/Assignment-1/blob/main/image_jenkins/6.jpg)
+>
+![](https://github.com/chatchai12/Assignment-1/blob/main/image_jenkins/7.jpg)
+>
+![](https://github.com/chatchai12/Assignment-1/blob/main/image_jenkins/8.jpg)
+>
